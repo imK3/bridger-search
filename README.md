@@ -138,9 +138,9 @@ This tool provides the data retrieval and visualization layer. For automated dow
 3. Let an AI agent (e.g., Claude) iteratively query addresses and follow the fund chain
 4. Feed results back into Bridger Search for visualization
 
-## Support
+## 🍜 Buy Me a Bowl of Noodles
 
-If you find this project useful, consider buying me a coffee:
+If this tool saved you some hours of manual tracing, you can send me a little something to keep the late-night debugging sessions fueled. No pressure — stars are free and equally appreciated ⭐
 
 **ETH/EVM:** `0x6dd5D3b87aAC6E0CB31F74248451D7536001f0c3`
 
