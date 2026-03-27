@@ -6,6 +6,10 @@ A professional cross-chain transaction analysis tool built for blockchain analys
 
 ![React](https://img.shields.io/badge/React-19-blue) ![TypeScript](https://img.shields.io/badge/TypeScript-5-blue) ![Vite](https://img.shields.io/badge/Vite-6-purple) ![License](https://img.shields.io/badge/License-MIT-green)
 
+## Screenshot
+
+![Bridger Search](image/screenshot.png)
+
 ## Overview
 
 Bridger Search helps blockchain analysts trace cross-chain fund movements by searching for correlated transactions based on time proximity and amount similarity.
@@ -45,7 +49,7 @@ For faster tracing, you can extend this tool via MCP (Model Context Protocol) to
 
 ```bash
 # Clone
-git clone https://github.com/user/bridger-search.git
+git clone https://github.com/imK3/bridger-search.git
 cd bridger-search
 
 # Set up Arkham auth
@@ -133,6 +137,14 @@ This tool provides the data retrieval and visualization layer. For automated dow
 2. Create prompt templates that describe your tracing methodology
 3. Let an AI agent (e.g., Claude) iteratively query addresses and follow the fund chain
 4. Feed results back into Bridger Search for visualization
+
+## Support
+
+If you find this project useful, consider buying me a coffee:
+
+**ETH/EVM:** `0x6dd5D3b87aAC6E0CB31F74248451D7536001f0c3`
+
+<img src="image/eth_address.gif" width="200" alt="ETH Donation QR" />
 
 ## License
 
